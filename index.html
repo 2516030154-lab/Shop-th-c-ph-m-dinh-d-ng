@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPremium - Thực Phẩm Dinh Dưỡng Cao Cấp</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <div class="bg-emerald-800 text-white text-xs py-2 px-4 flex justify-between items-center">
+        <div><i class="fa-solid fa-phone mr-1"></i> Hotline: 1900 xxxx</div>
+        <div class="hidden md:block">Cam kết 100% chính hãng - Giao hàng toàn quốc</div>
+        <div class="flex space-x-4">
+            <a href="#" class="hover:underline">Đăng nhập</a>
+            <a href="#" class="hover:underline">Đăng ký</a>
+        </div>
+    </div>
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <a href="#" class="text-2xl font-bold text-emerald-700 tracking-wide flex items-center">
+                <i class="fa-solid fa-leaf mr-2 text-amber-500"></i>NUTRI<span class="text-amber-500">PREMIUM</span>
+            </a>
+
+            <div class="w-full md:w-1/3 relative">
+                <input type="text" placeholder="Tìm sâm, tổ yến, đông trùng..." class="w-full pl-4 pr-10 py-2 border border-emerald-600 rounded-full focus:outline-none focus:ring-2 focus:ring-emerald-500 text-sm">
+                <button class="absolute right-3 top-2.5 text-emerald-600"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <nav class="flex items-center space-x-6 font-medium text-gray-700">
+                <a href="#" class="hover:text-emerald-600 text-emerald-700 font-bold">Trang Chủ</a>
+                <a href="#" class="hover:text-emerald-600">Sản Phẩm</a>
+                <a href="#" class="hover:text-emerald-600">Tin Tức</a>
+                <a href="#" class="hover:text-emerald-600">Liên Hệ</a>
+                <a href="#" class="relative text-emerald-700 text-xl hover:text-emerald-600">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="absolute -top-2 -right-2 bg-amber-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold">3</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-r flex flex-col justify-center from-emerald-800 to-emerald-600 text-white py-16 px-4 text-center md:text-left">
+        <div class="container mx-auto max-w-4xl">
+            <span class="bg-amber-500 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Giải pháp sức khỏe toàn diện</span>
+            <h1 class="text-3xl md:text-5xl font-extrabold mt-4 mb-6 leading-tight">Thực Phẩm Dinh Dưỡng <br><span class="text-amber-400">Chính Hãng & Thượng Hạng</span></h1>
+            <p class="text-base md:text-lg text-emerald-100 mb-8 max-w-xl">Nuôi dưỡng cơ thể từ sâu bên trong với các dòng sản phẩm Tổ Yến, Nhân Sâm, Đông Trùng Hạ Thảo và Cháo dinh dưỡng cao cấp.</p>
+            <a href="#san-pham" class="bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold px-8 py-3 rounded-md transition duration-300 shadow-lg">Mua Ngay Cầm Tay</a>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-2xl font-bold text-center text-emerald-800 mb-8 position-relative">Danh Mục Sản Phẩm</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-white p-4 rounded-xl shadow-xs border border-gray-100 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-3 text-amber-600 text-2xl"><i class="fa-solid fa-bowl-food"></i></div>
+                <h3 class="font-bold text-sm md:text-base">Tổ Yến Sào</h3>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-xs border border-gray-100 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-3 text-amber-600 text-2xl"><i class="fa-solid fa-seedling"></i></div>
+                <h3 class="font-bold text-sm md:text-base">Nhân Sâm Cao Ly</h3>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-xs border border-gray-100 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-3 text-amber-600 text-2xl"><i class="fa-solid fa-mug-hot"></i></div>
+                <h3 class="font-bold text-sm md:text-base">Cháo Dinh Dưỡng</h3>
+            </div>
+            <div class="bg-white p-4 rounded-xl shadow-xs border border-gray-100 text-center hover:shadow-md transition cursor-pointer">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-3 text-amber-600 text-2xl"><i class="fa-solid fa-mortar-pestle"></i></div>
+                <h3 class="font-bold text-sm md:text-base">Đông Trùng Hạ Thảo</h3>
+            </div>
+        </div>
+    </section>
+
+    <main id="san-pham" class="container mx-auto px-4 py-8">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="text-2xl font-bold text-emerald-800">Sản Phẩm Bán Chạy</h2>
+            <a href="#" class="text-emerald-600 hover:underline text-sm font-medium">Xem tất cả <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+            
+            <div class="bg-white rounded-lg overflow-hidden shadow-xs border border-gray-100 hover:shadow-lg transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1628102479107-df083b27b8a2?auto=format&fit=crop&w=400&q=80" alt="Tổ yến" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs text-amber-600 font-bold uppercase tracking-wider">Tổ Yến</span>
+                        <h3 class="font-bold text-gray-800 mt-1 line-clamp-2 hover:text-emerald-700 cursor-pointer">Tổ Yến Tinh Chế Thượng Hạng loại 1 (100g)</h3>
+                        <div class="flex items-center space-x-1 text-amber-400 text-xs mt-2">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="text-gray-400 ml-1 text-xs">(45)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 pt-0">
+                    <div class="text-lg font-bold text-emerald-700 mb-3">3.850.000 đ</div>
+                    <button class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium py-2 rounded-md transition"><i class="fa-solid fa-cart-plus mr-2"></i>Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-xs border border-gray-100 hover:shadow-lg transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=400&q=80" alt="Hồng Sâm" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs text-amber-600 font-bold uppercase tracking-wider">Nhân Sâm</span>
+                        <h3 class="font-bold text-gray-800 mt-1 line-clamp-2 hover:text-emerald-700 cursor-pointer">Nước Hồng Sâm 6 Năm Tuổi Hàn Quốc (30 gói)</h3>
+                        <div class="flex items-center space-x-1 text-amber-400 text-xs mt-2">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="text-gray-400 ml-1 text-xs">(120)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 pt-0">
+                    <div class="text-lg font-bold text-emerald-700 mb-3">1.250.000 đ</div>
+                    <button class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium py-2 rounded-md transition"><i class="fa-solid fa-cart-plus mr-2"></i>Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-xs border border-gray-100 hover:shadow-lg transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=400&q=80" alt="Cháo Tổ Yến" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs text-amber-600 font-bold uppercase tracking-wider">Cháo Dinh Dưỡng</span>
+                        <h3 class="font-bold text-gray-800 mt-1 line-clamp-2 hover:text-emerald-700 cursor-pointer">Cháo Tổ Yến Thịt Bằm Đóng Gói Cao Cấp</h3>
+                        <div class="flex items-center space-x-1 text-amber-400 text-xs mt-2">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="text-gray-400 ml-1 text-xs">(88)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 pt-0">
+                    <div class="text-lg font-bold text-emerald-700 mb-3">45.000 đ</div>
+                    <button class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium py-2 rounded-md transition"><i class="fa-solid fa-cart-plus mr-2"></i>Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg overflow-hidden shadow-xs border border-gray-100 hover:shadow-lg transition flex flex-col justify-between">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=400&q=80" alt="Đông trùng hạ thảo" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs text-amber-600 font-bold uppercase tracking-wider">Đông Trùng</span>
+                        <h3 class="font-bold text-gray-800 mt-1 line-clamp-2 hover:text-emerald-700 cursor-pointer">Đông Trùng Hạ Thảo Sấy Thăng Hoa (20g)</h3>
+                        <div class="flex items-center space-x-1 text-amber-400 text-xs mt-2">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            <span class="text-gray-400 ml-1 text-xs">(29)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4 pt-0">
+                    <div class="text-lg font-bold text-emerald-700 mb-3">950.000 đ</div>
+                    <button class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-medium py-2 rounded-md transition"><i class="fa-solid fa-cart-plus mr-2"></i>Thêm vào giỏ</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="bg-emerald-50 border-t border-b border-emerald-100 my-12 py-8">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+            <div class="p-4">
+                <i class="fa-solid fa-shield-halved text-3xl text-emerald-700 mb-3"></i>
+                <h4 class="font-bold text-lg text-emerald-950 mb-1">Kiểm Định Nghiêm Ngặt</h4>
+                <p class="text-sm text-gray-600">Sản phẩm đạt chuẩn ISO và ATTP bộ Y Tế.</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-truck-fast text-3xl text-emerald-700 mb-3"></i>
+                <h4 class="font-bold text-lg text-emerald-950 mb-1">Giao Hàng Siêu Tốc</h4>
+                <p class="text-sm text-gray-600">Nội thành giao nhanh trong vòng 2 giờ.</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-arrows-rotate text-3xl text-emerald-700 mb-3"></i>
+                <h4 class="font-bold text-lg text-emerald-950 mb-1">Đổi Trả Dễ Dàng</h4>
+                <p class="text-sm text-gray-600">Đổi trả miễn phí trong vòng 7 ngày nếu lỗi.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-emerald-950 text-emerald-100 pt-12 pb-6">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-emerald-900 pb-8">
+            <div>
+                <h3 class="text-xl font-bold text-white mb-4"><i class="fa-solid fa-leaf text-amber-500 mr-2"></i>NUTRI PREMIUM</h3>
+                <p class="text-sm text-emerald-200/80 leading-relaxed">Chuyên cung cấp các dòng sản phẩm dinh dưỡng, quà tặng sức khỏe thượng hạng cho mọi gia đình Việt.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Sản Phẩm</h4>
+                <ul class="space-y-2 text-sm text-emerald-200/80">
+                    <li><a href="#" class="hover:text-amber-400">Yến Sào Nguyên Tổ</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Hồng Sâm Củ Khô</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Cháo Đóng Gói Cao Cấp</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Đông Trùng Tây Tạng</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Chính Sách</h4>
+                <ul class="space-y-2 text-sm text-emerald-200/80">
+                    <li><a href="#" class="hover:text-amber-400">Chính sách bảo mật</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Chính sách vận chuyển</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Chính sách đổi trả</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Đăng Ký Nhận Tin</h4>
+                <p class="text-sm text-emerald-200/80 mb-3">Nhận ngay voucher giảm 10% cho đơn hàng đầu tiên.</p>
+                <div class="flex">
+                    <input type="email" placeholder="Email của bạn..." class="px-3 py-2 bg-emerald-900/50 border border-emerald-800 text-sm text-white rounded-l focus:outline-none w-full">
+                    <button class="bg-amber-500 hover:bg-amber-600 text-emerald-950 px-4 rounded-r font-bold"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-emerald-300/60 pt-6">
+            © 2026 NutriPremium. Thiết kế cho mục đích thương mại điện tử thực phẩm sức khỏe.
+        </div>
+    </footer>
+
+</body>
+</html>
